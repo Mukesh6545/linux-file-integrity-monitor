@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+security.log
+.file_hashes.txt
+file_hashes.txt
+test_folder/
+security_test/
